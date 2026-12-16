@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    
+
+<!-- Google Analytics 4 (G-6FPC42SNMP) -->
+<script>
+  (function () {
+    var host = window.location.hostname;
+    var isLocal = !host || host === 'localhost' || host === '127.0.0.1' || host === '::1';
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.buwifiTrack = function (eventName, params) {
+      if (isLocal) return;
+      window.gtag('event', eventName, params || {});
+    };
+    if (isLocal) return;
+
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-6FPC42SNMP';
+    document.head.appendChild(s);
+
+    window.gtag('js', new Date());
+    window.gtag('config', 'G-6FPC42SNMP');
+  })();
+</script>
+
+
+    
+
+
+
+<meta charset="utf-8">
+<title>WiFi Marketing ROI Calculators | BuWiFi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="shortcut icon" href="/assets/images/BuWiFi/BuWiFi.ico" type="image/x-icon">
+<link rel="icon" href="/assets/images/BuWiFi/BuWiFi.ico" type="image/x-icon">
+
+<!-- Bootstrap Css -->
+<link href="/assets/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Icons Css -->
+<link href="/assets/libs/@iconscout/unicons/css/line.css" rel="stylesheet">
+
+<!-- Style Css -->
+<link href="/assets/css/style.css" rel="stylesheet">
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Basic SEO -->
+<link rel="canonical" href="https://buwifi.com/roi-calculator/">
+<meta name="description" content="Interactive WiFi Marketing ROI Calculators by BuWiFi for Shopping Malls, Retail Chains, Coffee Shops, and Hotels &amp; Resorts. Model footfall, WiFi adoption, re…">
+<meta name="keywords" content="guest wifi, wifi analytics, wifi marketing, captive portal, landing page">
+<meta name="author" content="BuWiFi">
+
+<!-- Open Graph (Facebook, LinkedIn, WhatsApp, Slack) -->
+<meta property="og:site_name" content="BuWiFi">
+<meta property="og:title" content="WiFi Marketing ROI Calculators">
+<meta property="og:description" content="Interactive WiFi Marketing ROI Calculators by BuWiFi for Shopping Malls, Retail Chains, Coffee Shops, and Hotels &amp; Resorts. Model footfall, WiFi adoption, re…">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://buwifi.com/roi-calculator/">
+<meta property="og:image" content="https://buwifi.com/assets/images/og/default.png">
+
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WiFi Marketing ROI Calculators">
+<meta name="twitter:description" content="Interactive WiFi Marketing ROI Calculators by BuWiFi for Shopping Malls, Retail Chains, Coffee Shops, and Hotels &amp; Resorts. Model footfall, WiFi adoption, re…">
+<meta name="twitter:image" content="https://buwifi.com/assets/images/og/default.png">
+<meta name="twitter:site" content="@buwifi">
+
+
+
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <!-- Navbar Start -->
+<header id="topnav" class="defaultscroll sticky">
+    <div class="container">
+        <!-- Logo container-->
+        <div>
+        <a class="logo" href="/">
+            <span class="logo-light-mode">
+            <img src="/assets/images/BuWiFi/BuWiFi-logo-black.svg" class="l-dark" height="32" alt="BuWiFi Logo Dark">
+            <img src="/assets/images/BuWiFi/BuWiFi-logo-white.svg" class="l-light" height="32" alt="BuWiFi Logo Light">
+            </span>
+            <img src="/assets/images/BuWiFi/BuWiFi-logo-white.svg" height="32" class="logo-dark-mode" alt="BuWiFi Logo White">
+        </a>
+        </div>
+        <!-- End Logo container-->
+
+        <div class="menu-extras">
+            <div class="menu-item">
+                <!-- Mobile menu toggle-->
+                <a class="navbar-toggle" id="isToggle" onclick="toggleMenu()">
+                    <div class="lines">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </a>
+                <!-- End mobile menu toggle-->
+            </div>
+        </div>
+
+        <!--Demo CTA button Start-->
+        <ul class="buy-button list-inline mb-0 d-none d-sm-block">
+            <li class="list-inline-item mb-0">
+                <a href="/demo/">
+                    <div class="login-btn-primary"><span class="btn btn-primary px-3 py-2 fw-medium" style="font-size: 0.9rem;">Request a Demo</span></div>
+                    <div class="login-btn-light"><span class="btn btn-light text-primary px-3 py-2 fw-medium" style="font-size: 0.9rem;">Request a Demo</span></div>
+                </a>
+            </li>
+        </ul>
+        <!--Demo CTA button End-->
+
+        <div id="navigation">
+          <ul class="navigation-menu nav-light">
+            
+              <li class=" ">
+                <a href="/" class="sub-menu-item">
+                  <i class="uil uil-estate nav-item-icon" aria-hidden="true"></i><span>Home</span>
+                </a>
+                
+              </li>
+            
+              <li class="has-submenu parent-parent-menu-item ">
+                <a href="/services/" class="sub-menu-item">
+                  <i class="uil uil-layers nav-item-icon" aria-hidden="true"></i><span>Services</span>
+                </a>
+                
+                  <span class="menu-arrow"></span>
+                  <ul class="submenu">
+                    
+                      <li class="d-lg-none">
+                        <a href="/services/" class="sub-menu-item nav-sub-link fw-semibold">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-apps"></i></span><span>All Services</span>
+                        </a>
+                      </li>
+                    
+                    
+                      <li class="">
+                        <a href="/services/guestwifi/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-wifi"></i></span><span>Guest WiFi</span>
+                        </a>
+                        
+                      </li>
+                    
+                      <li class="">
+                        <a href="/services/analytics/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-chart-line"></i></span><span>Dwell Analytics</span>
+                        </a>
+                        
+                      </li>
+                    
+                      <li class="">
+                        <a href="/services/heatmap/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-map-marker"></i></span><span>WiFi Heatmaps</span>
+                        </a>
+                        
+                      </li>
+                    
+                      <li class="">
+                        <a href="/services/communication/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-message"></i></span><span>Campaigns & Surveys</span>
+                        </a>
+                        
+                      </li>
+                    
+                      <li class="">
+                        <a href="/services/cdp/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-users-alt"></i></span><span>CDP</span>
+                        </a>
+                        
+                      </li>
+                    
+                      <li class="">
+                        <a href="/services/dataintegration/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-sync"></i></span><span>Data Integration</span>
+                        </a>
+                        
+                      </li>
+                    
+                      <li class="">
+                        <a href="/services/networkmanagement/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-desktop-cloud-alt"></i></span><span>AP Monitoring</span>
+                        </a>
+                        
+                      </li>
+                    
+                      <li class="">
+                        <a href="/services/upwifi/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-hourglass"></i></span><span>UpWiFi (Beta)</span>
+                        </a>
+                        
+                      </li>
+                    
+                  </ul>
+                
+              </li>
+            
+              <li class="has-submenu parent-parent-menu-item ">
+                <a href="/industry/" class="sub-menu-item">
+                  <i class="uil uil-building nav-item-icon" aria-hidden="true"></i><span>Industries</span>
+                </a>
+                
+                  <span class="menu-arrow"></span>
+                  <ul class="submenu">
+                    
+                      <li class="d-lg-none">
+                        <a href="/industry/" class="sub-menu-item nav-sub-link fw-semibold">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-apps"></i></span><span>All Industries</span>
+                        </a>
+                      </li>
+                    
+                    
+                      <li class="">
+                        <a href="/industry/shoppingmall/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-shopping-bag"></i></span><span>Shopping Mall</span>
+                        </a>
+                        
+                      </li>
+                    
+                      <li class="">
+                        <a href="/industry/retailchain/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-store"></i></span><span>Retail Chain</span>
+                        </a>
+                        
+                      </li>
+                    
+                      <li class="">
+                        <a href="/industry/restaurant/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-restaurant"></i></span><span>Restaurant</span>
+                        </a>
+                        
+                      </li>
+                    
+                      <li class="">
+                        <a href="/industry/hospitality/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-bed"></i></span><span>Hospitality</span>
+                        </a>
+                        
+                      </li>
+                    
+                      <li class="">
+                        <a href="/industry/venues/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-building"></i></span><span>Event Venues</span>
+                        </a>
+                        
+                      </li>
+                    
+                      <li class="">
+                        <a href="/industry/transportation/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-plane"></i></span><span>Transportation</span>
+                        </a>
+                        
+                      </li>
+                    
+                  </ul>
+                
+              </li>
+            
+              <li class=" ">
+                <a href="/pricing/" class="sub-menu-item">
+                  <i class="uil uil-pricetag-alt nav-item-icon" aria-hidden="true"></i><span>Pricing</span>
+                </a>
+                
+              </li>
+            
+              <li class="has-submenu parent-parent-menu-item ">
+                <a href="javascript:void(0)" class="sub-menu-item">
+                  <i class="uil uil-briefcase-alt nav-item-icon" aria-hidden="true"></i><span>Company</span>
+                </a>
+                
+                  <span class="menu-arrow"></span>
+                  <ul class="submenu">
+                    
+                    
+                      <li class="">
+                        <a href="/company/about/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-info-circle"></i></span><span>About</span>
+                        </a>
+                        
+                      </li>
+                    
+                      <li class="has-submenu parent-menu-item">
+                        <a href="/case-study/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-award"></i></span><span>Case Studies</span>
+                        </a>
+                        
+                          <span class="submenu-arrow"></span>
+                          <ul class="submenu">
+                            
+                              <li class="d-lg-none">
+                                <a href="/case-study/" class="sub-menu-item nav-sub-link fw-semibold">
+                                  <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-apps"></i></span><span>All Case Studies</span>
+                                </a>
+                              </li>
+                            
+                            
+                              <li>
+                                <a href="/customers/emaar/" class="sub-menu-item nav-sub-link">
+                                  <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-shopping-bag"></i></span><span>Emaar Square Mall</span>
+                                </a>
+                              </li>
+                            
+                              <li>
+                                <a href="/customers/teknosa/" class="sub-menu-item nav-sub-link">
+                                  <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-store"></i></span><span>Teknosa</span>
+                                </a>
+                              </li>
+                            
+                          </ul>
+                        
+                      </li>
+                    
+                      <li class="has-submenu parent-menu-item">
+                        <a href="/roi-calculator/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-calculator-alt"></i></span><span>ROI Calculators</span>
+                        </a>
+                        
+                          <span class="submenu-arrow"></span>
+                          <ul class="submenu">
+                            
+                              <li class="d-lg-none">
+                                <a href="/roi-calculator/" class="sub-menu-item nav-sub-link fw-semibold">
+                                  <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-apps"></i></span><span>All ROI Calculators</span>
+                                </a>
+                              </li>
+                            
+                            
+                              <li>
+                                <a href="/roi-calculator/shopping-mall/" class="sub-menu-item nav-sub-link">
+                                  <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-shopping-bag"></i></span><span>Shopping Malls</span>
+                                </a>
+                              </li>
+                            
+                              <li>
+                                <a href="/roi-calculator/retail/" class="sub-menu-item nav-sub-link">
+                                  <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-store"></i></span><span>Retailers</span>
+                                </a>
+                              </li>
+                            
+                              <li>
+                                <a href="/roi-calculator/coffee-shop/" class="sub-menu-item nav-sub-link">
+                                  <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-coffee"></i></span><span>Coffee Shops</span>
+                                </a>
+                              </li>
+                            
+                              <li>
+                                <a href="/roi-calculator/hotel/" class="sub-menu-item nav-sub-link">
+                                  <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-bed"></i></span><span>Hotels & Resorts</span>
+                                </a>
+                              </li>
+                            
+                          </ul>
+                        
+                      </li>
+                    
+                      <li class="">
+                        <a href="/compare/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-comparison"></i></span><span>Compare</span>
+                        </a>
+                        
+                      </li>
+                    
+                      <li class="">
+                        <a href="/glossary/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-book-alt"></i></span><span>Glossary</span>
+                        </a>
+                        
+                      </li>
+                    
+                      <li class="">
+                        <a href="/faq/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-question-circle"></i></span><span>FAQ</span>
+                        </a>
+                        
+                      </li>
+                    
+                      <li class="">
+                        <a href="/privacy/" class="sub-menu-item nav-sub-link">
+                          <span class="nav-sub-icon" aria-hidden="true"><i class="uil uil-shield-check"></i></span><span>Privacy Policy</span>
+                        </a>
+                        
+                      </li>
+                    
+                  </ul>
+                
+              </li>
+            
+              <li class=" ">
+                <a href="/blog/" class="sub-menu-item">
+                  <i class="uil uil-book-open nav-item-icon" aria-hidden="true"></i><span>Blog</span>
+                </a>
+                
+              </li>
+            
+          </ul>
+          <div class="d-lg-none px-3 py-3 border-top">
+            <a href="/demo/" class="btn btn-primary w-100">Request a Demo</a>
+          </div>
+        </div><!--end navigation-->
+
+    </div><!--end container-->
+</header><!--end header-->
+<!-- Navbar End -->
+
+
+    <!-- Page Content -->
+    <main role="main">
+  
+
+
+
+
+
+
+
+
+
+
+<!-- Unified Default Editorial Hero -->
+<section class="page-ed-hero position-relative overflow-hidden" style="background-image: url('/assets/images/BuWiFi/analytics.jpg');">
+  <div class="page-ed-hero-overlay" aria-hidden="true"></div>
+  <div class="container position-relative" style="z-index: 2;">
+    <div class="page-ed-hero-inner">
+
+      <!-- Clean Top Breadcrumb & Light Pill -->
+      <nav aria-label="breadcrumb" class="d-flex flex-wrap align-items-center gap-2 mb-3">
+        <a href="/" class="page-ed-back">
+          <i class="uil uil-arrow-left"></i>
+          <span>Home</span>
+        </a>
+        
+        <span class="page-ed-sep" aria-hidden="true">/</span>
+        <span class="page-ed-pill">WiFi Marketing ROI Calculators</span>
+        
+      </nav>
+
+      <!-- Page Headline -->
+      <h1 class="page-ed-title">WiFi Marketing ROI Calculators</h1>
+
+      <!-- Page Subtitle -->
+      
+      <p class="page-ed-sub">Estimate incremental revenue, repeat-visit lift, and sponsorship potential from turning your existing Guest WiFi into a first-party growth channel.</p>
+      
+
+      <!-- Contextual Trust / Meta Row -->
+      
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<section class="section pt-5">
+  <div class="container">
+
+    <!-- _includes/home/section-header.html -->
+<div class="row justify-content-center">
+  <div class="col-12 text-center">
+    <div class="section-title mb-4 pb-2">
+      <h6 class="text-primary">Interactive Tools</h6>
+      <h4 class="title mb-4">Choose Your Industry Calculator</h4>
+      <p class="text-muted para-desc mx-auto mb-0">
+        Each calculator is pre-calibrated with realistic footfall, WiFi adoption, basket size, and monetization drivers for your venue type—with instant support for USD, EUR, TRY, and GBP.
+      </p>
+    </div>
+  </div>
+</div>
+
+    <!-- 4 Industry Calculator Cards (Balanced 2×2 Subgrid) -->
+    <div class="bw-grid-2 mb-5">
+
+      <!-- Shopping Mall -->
+      
+      <div class="card border-0 shadow-sm rounded-3 p-4 bg-white roi-hub-card bw-subgrid-5">
+        <div class="d-flex align-items-center justify-content-between mb-3">
+          <div class="roi-hub-icon rounded d-inline-flex align-items-center justify-content-center">
+            <i class="uil uil-shopping-bag fs-3"></i>
+          </div>
+          <span class="badge bg-soft-primary text-primary fw-normal">Malls & Retail Centers</span>
+        </div>
+        <h4 class="mb-2" style="font-size: 1.3rem;">Shopping Malls</h4>
+        <p class="text-muted small mb-4" style="line-height: 1.6;">
+          Estimate incremental tenant sales and direct captive-portal sponsorship revenue across your shopping centers.
+        </p>
+        <ul class="list-unstyled text-muted small mb-4">
+          <li class="mb-2 d-flex align-items-start"><i data-feather="check-circle" class="fea icon-sm text-primary me-2 mt-1 flex-shrink-0"></i><span>Models <strong>Tenant Sales Lift</strong> + <strong>Portal Sponsorship CPM</strong></span></li>
+          <li class="mb-2 d-flex align-items-start"><i data-feather="check-circle" class="fea icon-sm text-primary me-2 mt-1 flex-shrink-0"></i><span>Supports single flagship malls or multi-property portfolios</span></li>
+          <li class="mb-0 d-flex align-items-start"><i data-feather="check-circle" class="fea icon-sm text-primary me-2 mt-1 flex-shrink-0"></i><span>Includes sensitivity scenarios &amp; annual portal impressions</span></li>
+        </ul>
+        <div class="bw-subgrid-foot">
+          <a href="/roi-calculator/shopping-mall/" class="btn btn-primary w-100">
+            Open Mall ROI Calculator <i class="uil uil-arrow-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Retailers -->
+      
+      <div class="card border-0 shadow-sm rounded-3 p-4 bg-white roi-hub-card bw-subgrid-5">
+        <div class="d-flex align-items-center justify-content-between mb-3">
+          <div class="roi-hub-icon rounded d-inline-flex align-items-center justify-content-center">
+            <i class="uil uil-store fs-3"></i>
+          </div>
+          <span class="badge bg-soft-primary text-primary fw-normal">Retail Chains & Stores</span>
+        </div>
+        <h4 class="mb-2" style="font-size: 1.3rem;">Retailers</h4>
+        <p class="text-muted small mb-4" style="line-height: 1.6;">
+          Estimate incremental store sales and verified CRM growth from turning in-store Guest WiFi into an automated marketing channel.
+        </p>
+        <ul class="list-unstyled text-muted small mb-4">
+          <li class="mb-2 d-flex align-items-start"><i data-feather="check-circle" class="fea icon-sm text-primary me-2 mt-1 flex-shrink-0"></i><span>Models <strong>In-Store Conversion</strong> &amp; <strong>CRM Win-Back Lift</strong></span></li>
+          <li class="mb-2 d-flex align-items-start"><i data-feather="check-circle" class="fea icon-sm text-primary me-2 mt-1 flex-shrink-0"></i><span>Presets for boutiques, regional groups, and 100+ store chains</span></li>
+          <li class="mb-0 d-flex align-items-start"><i data-feather="check-circle" class="fea icon-sm text-primary me-2 mt-1 flex-shrink-0"></i><span>Calculates chain-wide and per-store annual sales lift</span></li>
+        </ul>
+        <div class="bw-subgrid-foot">
+          <a href="/roi-calculator/retail/" class="btn btn-primary w-100">
+            Open Retail ROI Calculator <i class="uil uil-arrow-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Coffee Shops -->
+      
+      <div class="card border-0 shadow-sm rounded-3 p-4 bg-white roi-hub-card bw-subgrid-5">
+        <div class="d-flex align-items-center justify-content-between mb-3">
+          <div class="roi-hub-icon rounded d-inline-flex align-items-center justify-content-center">
+            <i class="uil uil-coffee fs-3"></i>
+          </div>
+          <span class="badge bg-soft-primary text-primary fw-normal">Coffee Shops, Cafes & QSRs</span>
+        </div>
+        <h4 class="mb-2" style="font-size: 1.3rem;">Coffee Shops</h4>
+        <p class="text-muted small mb-4" style="line-height: 1.6;">
+          Estimate the annual revenue lift from turning daily cafe WiFi logins into repeat visits, loyalty sign-ups, and automated win-back campaigns.
+        </p>
+        <ul class="list-unstyled text-muted small mb-4">
+          <li class="mb-2 d-flex align-items-start"><i data-feather="check-circle" class="fea icon-sm text-primary me-2 mt-1 flex-shrink-0"></i><span>Built around <strong>POS Daily Visits</strong> &amp; <strong>Average Ticket</strong></span></li>
+          <li class="mb-2 d-flex align-items-start"><i data-feather="check-circle" class="fea icon-sm text-primary me-2 mt-1 flex-shrink-0"></i><span>Tailored for independent cafes, specialty groups &amp; chains</span></li>
+          <li class="mb-0 d-flex align-items-start"><i data-feather="check-circle" class="fea icon-sm text-primary me-2 mt-1 flex-shrink-0"></i><span>Shows how a 1%–2% repeat lift compounds all year</span></li>
+        </ul>
+        <div class="bw-subgrid-foot">
+          <a href="/roi-calculator/coffee-shop/" class="btn btn-primary w-100">
+            Open Coffee Shop Calculator <i class="uil uil-arrow-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hotels & Resorts -->
+      
+      <div class="card border-0 shadow-sm rounded-3 p-4 bg-white roi-hub-card bw-subgrid-5">
+        <div class="d-flex align-items-center justify-content-between mb-3">
+          <div class="roi-hub-icon rounded d-inline-flex align-items-center justify-content-center">
+            <i class="uil uil-bed fs-3"></i>
+          </div>
+          <span class="badge bg-soft-primary text-primary fw-normal">Hotels & Resorts</span>
+        </div>
+        <h4 class="mb-2" style="font-size: 1.3rem;">Hotels & Resorts</h4>
+        <p class="text-muted small mb-4" style="line-height: 1.6;">
+          Estimate incremental on-property F&B, spa, and direct return-booking revenue from turning hotel Guest WiFi into a verified first-party channel.
+        </p>
+        <ul class="list-unstyled text-muted small mb-4">
+          <li class="mb-2 d-flex align-items-start"><i data-feather="check-circle" class="fea icon-sm text-primary me-2 mt-1 flex-shrink-0"></i><span>Models <strong>On-Property F&amp;B / Spa</strong> &amp; <strong>Direct Return Stays</strong></span></li>
+          <li class="mb-2 d-flex align-items-start"><i data-feather="check-circle" class="fea icon-sm text-primary me-2 mt-1 flex-shrink-0"></i><span>Flat per-property SaaS rate (<strong>$0 per in-room AP</strong>)</span></li>
+          <li class="mb-0 d-flex align-items-start"><i data-feather="check-circle" class="fea icon-sm text-primary me-2 mt-1 flex-shrink-0"></i><span>Verified SMS OTP &amp; automated CSAT surveys—zero PMS needed</span></li>
+        </ul>
+        <div class="bw-subgrid-foot">
+          <a href="/roi-calculator/hotel/" class="btn btn-primary w-100">
+            Open Hotel ROI Calculator <i class="uil uil-arrow-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Side-by-Side Comparison -->
+    <div class="card border-0 shadow-sm rounded-3 p-4 p-md-5 bg-light">
+      <div class="mb-4">
+        <h4 class="mb-1">How Guest WiFi Value Differs by Venue Type</h4>
+        <p class="text-muted small mb-0">Compare the primary revenue levers and typical WiFi benchmarks across each model.</p>
+      </div>
+
+      <div class="table-responsive">
+        <table class="table bg-white rounded overflow-hidden mb-0 align-middle small">
+          <thead class="table-light">
+            <tr>
+              <th class="py-3 px-3">Venue Type</th>
+              <th class="py-3 px-3">Typical WiFi Adoption</th>
+              <th class="py-3 px-3">Primary ROI Levers</th>
+              <th class="py-3 px-3">Recommended BuWiFi Modules</th>
+              <th class="py-3 px-3 text-end">Calculator</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="py-3 px-3 fw-medium text-dark">Shopping Malls</td>
+              <td class="py-3 px-3 text-muted">15% – 25%</td>
+              <td class="py-3 px-3 text-muted">Direct portal sponsorships (CPM), tenant sales lift, dwell &amp; loyalty</td>
+              <td class="py-3 px-3 text-muted">Guest WiFi, WiFi Analytics, Campaigns, CDP &amp; APIs, UpWiFi</td>
+              <td class="py-3 px-3 text-end">
+                <a href="/roi-calculator/shopping-mall/" class="text-primary fw-medium">Launch <i class="uil uil-arrow-right"></i></a>
+              </td>
+            </tr>
+            <tr>
+              <td class="py-3 px-3 fw-medium text-dark">Retail Chains</td>
+              <td class="py-3 px-3 text-muted">10% – 20%</td>
+              <td class="py-3 px-3 text-muted">Browser-to-buyer capture, CRM enrichment, lapsed-shopper win-back</td>
+              <td class="py-3 px-3 text-muted">Guest WiFi, WiFi Analytics, Campaigns, CDP &amp; APIs</td>
+              <td class="py-3 px-3 text-end">
+                <a href="/roi-calculator/retail/" class="text-primary fw-medium">Launch <i class="uil uil-arrow-right"></i></a>
+              </td>
+            </tr>
+            <tr>
+              <td class="py-3 px-3 fw-medium text-dark">Coffee Shops &amp; Cafes</td>
+              <td class="py-3 px-3 text-muted">20% – 40%</td>
+              <td class="py-3 px-3 text-muted">Repeat-visit frequency, Scratch &amp; Win coupons, automated CSAT surveys</td>
+              <td class="py-3 px-3 text-muted">Guest WiFi, Campaigns, Automated Surveys, CDP &amp; APIs</td>
+              <td class="py-3 px-3 text-end">
+                <a href="/roi-calculator/coffee-shop/" class="text-primary fw-medium">Launch <i class="uil uil-arrow-right"></i></a>
+              </td>
+            </tr>
+            <tr>
+              <td class="py-3 px-3 fw-medium text-dark">Hotels &amp; Resorts</td>
+              <td class="py-3 px-3 text-muted">65% – 90%</td>
+              <td class="py-3 px-3 text-muted">On-property F&amp;B/spa offers, automated CSAT surveys, direct repeat stays</td>
+              <td class="py-3 px-3 text-muted">Guest WiFi, Campaigns, Automated Surveys, CDP &amp; APIs</td>
+              <td class="py-3 px-3 text-end">
+                <a href="/roi-calculator/hotel/" class="text-primary fw-medium">Launch <i class="uil uil-arrow-right"></i></a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  .roi-hub-card {
+    border: 1px solid #eef0f4 !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .roi-hub-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(22, 28, 45, 0.09) !important;
+  }
+
+  .roi-hub-icon {
+    width: 52px;
+    height: 52px;
+    background: rgba(47, 85, 212, 0.1);
+    color: var(--bs-primary, #2f55d4);
+  }
+</style>
+
+</main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+
+
+    <div class="pt-5 pb-2">
+        <div class="container px-3 px-sm-4">
+            <div class="buwifi-closing-cta rounded-4 p-4 p-md-5 text-center position-relative overflow-hidden">
+                <div class="position-relative" style="z-index: 2;">
+                    <div class="hero-eyebrow-pill d-inline-flex align-items-center gap-2 mb-3">
+                        <span class="hero-live-dot" aria-hidden="true"></span>
+                        <span>1-Month Live Proof of Concept Available</span>
+                    </div>
+
+                    <h2 class="text-white fw-bold mb-3 buwifi-closing-title">
+                        Ready to Turn Guest WiFi Into <span class="hero-title-accent">Measurable Growth?</span>
+                    </h2>
+
+                    <p class="text-white-50 mx-auto mb-4" style="max-width: 620px; font-size: 1rem; line-height: 1.65;">
+                        Deploy BuWiFi remotely on your existing access points in days—capture verified first-party profiles, unlock live footfall intelligence, and drive repeat visits with zero hardware replacement.
+                    </p>
+
+                    <div class="d-flex flex-wrap justify-content-center gap-3 mb-4">
+                        <a href="/demo/" class="btn btn-primary hero-btn-primary px-4 py-2 fw-medium d-inline-flex align-items-center">
+                            <span>Book a Live Demo</span>
+                            <i class="uil uil-arrow-right ms-2 fs-6 lh-1"></i>
+                        </a>
+                        <a href="/roi-calculator/" class="btn hero-btn-secondary px-4 py-2 fw-medium d-inline-flex align-items-center">
+                            <span>Estimate Your ROI</span>
+                            <i class="uil uil-calculator-alt ms-2 fs-6 lh-1"></i>
+                        </a>
+                        <a href="/pricing/" class="btn hero-btn-secondary px-4 py-2 fw-medium d-inline-flex align-items-center">
+                            <span>View Pricing</span>
+                        </a>
+                    </div>
+
+                    <div class="buwifi-closing-trust d-flex flex-wrap justify-content-center gap-3 gap-md-4 small">
+                        <span><i class="uil uil-check-circle text-info me-1"></i> Unlimited Access Points</span>
+                        <span><i class="uil uil-check-circle text-info me-1"></i> Zero Extra Hardware</span>
+                        <span><i class="uil uil-check-circle text-info me-1"></i> 5651, KVKK &amp; GDPR Compliant</span>
+                    </div>
+                </div>
+            </div>
+        </div><!--end container-->
+    </div><!--end div-->
+
+
+
+                
+               
+
+
+
+    <div class="container px-3 px-sm-4">
+        <div class="row">
+            <div class="col-12">
+                <div class="footer-py-60 footer-border">
+                    <div class="row">
+                        <div class="col-lg-4 col-12 mb-0 mb-md-4 pb-0 pb-md-2">
+                            <a href="/" class="logo-footer">
+                                <img src="/assets/images/BuWiFi/BuWiFi-logo-white.svg" height="32" alt="BuWiFi">
+                            </a>
+                            <p class="mt-4">BuWiFi turns your existing Guest WiFi into verified first-party customer data, real-time location analytics, and automated engagement across retail, malls, hospitality, and venues.</p>
+                            <ul class="list-unstyled social-icon foot-social-icon mb-0 mt-4">
+                                <li class="list-inline-item mb-0"><a href="https://linkedin.com/company/buwifi" target="_blank" rel="noopener noreferrer" class="rounded" aria-label="BuWiFi on LinkedIn"><i data-feather="linkedin" class="fea icon-sm fea-social"></i></a></li>
+                                <li class="list-inline-item mb-0"><a href="https://twitter.com/gobuwifi" target="_blank" rel="noopener noreferrer" class="rounded" aria-label="BuWiFi on X"><i data-feather="twitter" class="fea icon-sm fea-social"></i></a></li>
+                                <li class="list-inline-item mb-0"><a href="https://instagram.com/buwifi" target="_blank" rel="noopener noreferrer" class="rounded" aria-label="BuWiFi on Instagram"><i data-feather="instagram" class="fea icon-sm fea-social"></i></a></li>
+                                <li class="list-inline-item mb-0"><a href="/feed.xml" class="rounded" aria-label="BuWiFi RSS Feed"><i data-feather="rss" class="fea icon-sm fea-social"></i></a></li>
+                            </ul>
+                        </div><!--end col-->
+
+                        
+                        
+                            
+                        
+                            
+
+                            <div class="col-lg-3 col-md-4 col-12 mt-4 mt-sm-0 pt-2 pt-sm-0">
+                                <h5 class="text-light footer-head">Services</h5>
+                                <ul class="list-unstyled footer-list mt-4">
+                                    
+                                        <!-- <li><a href="https://buwifi.com/services/guestwifi/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Guest WiFi</a></li> -->
+                                        <li><a href="/services/guestwifi/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Guest WiFi</a></li>
+                                    
+                                        <!-- <li><a href="https://buwifi.com/services/analytics/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Dwell Analytics</a></li> -->
+                                        <li><a href="/services/analytics/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Dwell Analytics</a></li>
+                                    
+                                        <!-- <li><a href="https://buwifi.com/services/heatmap/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>WiFi Heatmaps</a></li> -->
+                                        <li><a href="/services/heatmap/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>WiFi Heatmaps</a></li>
+                                    
+                                        <!-- <li><a href="https://buwifi.com/services/communication/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Campaigns & Surveys</a></li> -->
+                                        <li><a href="/services/communication/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Campaigns & Surveys</a></li>
+                                    
+                                        <!-- <li><a href="https://buwifi.com/services/cdp/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>CDP</a></li> -->
+                                        <li><a href="/services/cdp/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>CDP</a></li>
+                                    
+                                        <!-- <li><a href="https://buwifi.com/services/dataintegration/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Data Integration</a></li> -->
+                                        <li><a href="/services/dataintegration/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Data Integration</a></li>
+                                    
+                                        <!-- <li><a href="https://buwifi.com/services/networkmanagement/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>AP Monitoring</a></li> -->
+                                        <li><a href="/services/networkmanagement/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>AP Monitoring</a></li>
+                                    
+                                        <!-- <li><a href="https://buwifi.com/services/upwifi/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>UpWiFi (Beta)</a></li> -->
+                                        <li><a href="/services/upwifi/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>UpWiFi (Beta)</a></li>
+                                    
+                                </ul>
+                            </div>
+                            
+                        
+                            
+                        
+                            
+                        
+                            
+                        
+                            
+                        
+
+
+                        
+                        
+                            
+                        
+                            
+                        
+                            
+
+                            <div class="col-lg-3 col-md-4 col-12 mt-4 mt-sm-0 pt-2 pt-sm-0">
+                                <h5 class="text-light footer-head">Industries</h5>
+                                <ul class="list-unstyled footer-list mt-4">
+                                    
+                                        <li><a href="/industry/shoppingmall/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Shopping Mall</a></li>
+                                    
+                                        <li><a href="/industry/retailchain/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Retail Chain</a></li>
+                                    
+                                        <li><a href="/industry/restaurant/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Restaurant</a></li>
+                                    
+                                        <li><a href="/industry/hospitality/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Hospitality</a></li>
+                                    
+                                        <li><a href="/industry/venues/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Event Venues</a></li>
+                                    
+                                        <li><a href="/industry/transportation/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Transportation</a></li>
+                                    
+                                </ul>
+                            </div>
+                            
+                        
+                            
+                        
+                            
+                        
+                            
+                        
+
+                        
+                        
+                            
+                        
+                            
+                        
+                            
+                        
+                            
+                        
+                            
+
+                            <div class="col-lg-2 col-md-4 col-12 mt-4 mt-sm-0 pt-2 pt-sm-0">
+                                <h5 class="text-light footer-head">Company</h5>
+                                <ul class="list-unstyled footer-list mt-4">
+                                    <li><a href="/pricing/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Pricing</a></li>
+                                    
+                                        <li><a href="/company/about/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>About</a></li>
+                                    
+                                        <li><a href="/case-study/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Case Studies</a></li>
+                                    
+                                        <li><a href="/roi-calculator/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>ROI Calculators</a></li>
+                                    
+                                        <li><a href="/compare/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Compare</a></li>
+                                    
+                                        <li><a href="/glossary/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Glossary</a></li>
+                                    
+                                        <li><a href="/faq/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>FAQ</a></li>
+                                    
+                                        <li><a href="/privacy/" class="text-foot"><i class="uil uil-angle-right-b me-1"></i>Privacy Policy</a></li>
+                                    
+                                </ul>
+                            </div>
+                            
+                        
+                            
+                        
+
+                    </div><!--end row-->
+                </div>
+            </div><!--end col-->
+        </div><!--end row-->
+    </div><!--end container-->
+
+    <div class="footer-py-30 footer-bar">
+        <div class="container text-center">
+            <div class="row align-items-center">
+                <div class="col-sm-6">
+                    <div class="text-sm-start">
+                        <p class="mb-0">© 2026
+                            <a href="/" class="text-reset">BuWiFi</a>
+                        </p>
+                    </div>
+                </div><!--end col-->
+
+                <div class="col-sm-6 mt-4 mt-sm-0 pt-2 pt-sm-0">
+                    <ul class="list-unstyled text-sm-end mb-0">
+                        <li class="list-inline-item"><a href="/privacy/" class="text-foot">Privacy Policy</a></li>
+                    </ul>
+                </div><!--end col-->
+            </div><!--end row-->
+        </div><!--end container-->
+    </div>
+</footer><!--end footer-->
+
+
+    <!-- Back to top -->
+    <a href="#" onclick="topFunction()" id="back-to-top" class="back-to-top fs-5" aria-label="Back to top"><i data-feather="arrow-up" class="fea icon-sm icons align-middle"></i></a>
+
+    <!-- Scripts -->
+    <!-- JAVASCRIPT -->
+<script src="/assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  // If local bootstrap is missing or didn't load, dynamically load CDN fallback
+  (function(){
+    function loadScript(src){
+      var s=document.createElement('script');s.src=src;s.async=false;document.head.appendChild(s);
+    }
+    // quick check: bootstrap's Carousel uses bootstrap.Carousel or window.bootstrap
+    if (typeof bootstrap === 'undefined'){
+      console.warn('local bootstrap not found — loading CDN fallback');
+      loadScript('https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js');
+    }
+  })();
+</script>
+
+<!-- feather icons -->
+<script src="/assets/libs/feather-icons/feather.min.js"></script>
+<!-- Plugins init -->
+<script src="/assets/js/plugins.init.js"></script>
+<!-- Main JS -->
+<script src="/assets/js/app.js"></script>
+
+<!-- Auto-highlight "Label:" prefix in content bullet items -->
+<script>
+  (function () {
+    function firstMeaningfulNode(parent) {
+      for (var i = 0; i < parent.childNodes.length; i++) {
+        var n = parent.childNodes[i];
+        if (n.nodeType === 3 && !n.nodeValue.trim()) continue;
+        return n;
+      }
+      return null;
+    }
+
+    function highlightBulletLead(li) {
+      var container = li;
+      var first = firstMeaningfulNode(container);
+      if (!first) return;
+
+      // Handle loose Markdown lists wrapped in <li><p>...</p></li>
+      if (first.nodeType === 1 && first.tagName === 'P') {
+        container = first;
+        first = firstMeaningfulNode(container);
+        if (!first) return;
+      }
+
+      // Case 1: <li><strong>Label:</strong> ...</li> or <li><strong>Label</strong>: ...</li>
+      if (first.nodeType === 1 && (first.tagName === 'STRONG' || first.tagName === 'B')) {
+        var txt = first.textContent.trim();
+        if (txt.endsWith(':')) {
+          first.classList.add('bullet-lead');
+          return;
+        }
+        var next = first.nextSibling;
+        if (next && next.nodeType === 3 && next.nodeValue.startsWith(':')) {
+          first.textContent = first.textContent + ':';
+          next.nodeValue = next.nodeValue.slice(1);
+          first.classList.add('bullet-lead');
+        }
+        return;
+      }
+
+      // Case 2: <li>Plain Text Label: description...</li>
+      if (first.nodeType === 3) {
+        var raw = first.nodeValue;
+        var match = raw.match(/^(\s*)([^:.?!\n]{1,80}:)(\s+[\s\S]*)$/);
+        if (match && !/(?:https?|mailto):$/i.test(match[2])) {
+          var span = document.createElement('span');
+          span.className = 'bullet-lead';
+          span.textContent = match[2];
+          var rest = document.createTextNode(match[3]);
+          if (match[1]) {
+            container.insertBefore(document.createTextNode(match[1]), first);
+          }
+          container.insertBefore(span, first);
+          container.insertBefore(rest, first);
+          container.removeChild(first);
+        }
+      }
+    }
+
+    var selector = '.case-study-content li, .post-content li, ul.list-default li, #privacyContent li';
+    document.querySelectorAll(selector).forEach(highlightBulletLead);
+  })();
+</script>
+  </body>
+</html>

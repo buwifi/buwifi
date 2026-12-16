@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /assets/libs/
+Disallow: /assets/images/BuWiFi/usecases/
+
+Sitemap: https://buwifi.com/sitemap.xml
